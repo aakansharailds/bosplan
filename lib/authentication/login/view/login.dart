@@ -1,6 +1,6 @@
 import 'package:bosplan/authentication/forgetpassword/view/forgetpassword.dart';
 import 'package:bosplan/authentication/login/controller/login_controller.dart';
-import 'package:bosplan/authentication/utils/textinput.dart';
+import 'package:bosplan/utils/textinput.dart';
 import 'package:bosplan/constants/app_colors.dart';
 import 'package:bosplan/authentication/register/view/register.dart';
 import 'package:flutter/material.dart';

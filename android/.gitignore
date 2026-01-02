@@ -6,6 +6,15 @@ gradle-wrapper.jar
 /local.properties
 GeneratedPluginRegistrant.java
 .cxx/
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+Generated.xcconfig
+*.iml
+.idea/
 
 # Remember to never publicly share your keystore.
 # See https://flutter.dev/to/reference-keystore

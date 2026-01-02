@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:bosplan/authentication/register/model/model_register.dart';
-import 'package:bosplan/authentication/utils/api_client.dart';
+import 'package:bosplan/utils/api_client.dart';
 
 class RegisterApi {
   static Future<void> register(RegisterRequest request) async {

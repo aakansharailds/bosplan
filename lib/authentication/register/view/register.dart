@@ -1,13 +1,14 @@
+import 'package:bosplan/home/navigation_bar/view/main_home.dart';
 import 'package:bosplan/authentication/login/view/login.dart';
 import 'package:bosplan/authentication/register/controller/register_controller.dart';
-import 'package:bosplan/authentication/utils/textinput.dart';
+import 'package:bosplan/utils/textinput.dart';
 import 'package:bosplan/constants/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
 
 class RegisterationScreen extends StatelessWidget {
   RegisterationScreen({super.key});
-  final RegisterController controller = RegisterController();
+  final HomepageController controller = HomepageController();
 
   @override
   Widget build(BuildContext context) {
@@ -93,7 +94,12 @@ class RegisterationScreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(6),
                     ),
                   ),
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (_) => HomePage()),
+                    );
+                  },
                   child: const Text(
                     'Register',
                     style: TextStyle(
@@ -110,10 +116,6 @@ class RegisterationScreen extends StatelessWidget {
               InkWell(
                 onTap: () {
                   Get.to(LoginScreen());
-                  // Navigator.push(
-                  //   context,
-                  //   MaterialPageRoute(builder: (_) => LoginScreen()),
-                  // );
                 },
                 child: Center(
                   child: Text(
